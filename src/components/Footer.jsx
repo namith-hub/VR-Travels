@@ -10,7 +10,7 @@ const Footer = () => {
           <div className="space-y-6">
             <a href="#home" className="inline-block group">
               <img 
-                src="/images/logo.png" 
+                src="./images/logo.png" 
                 alt="Vara Travels Logo" 
                 className="h-32 md:h-40 lg:h-56 w-auto object-contain -my-4 md:-my-8 lg:-my-12 group-hover:scale-105 transition-transform drop-shadow-xl"
               />

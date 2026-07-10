@@ -29,7 +29,7 @@ const Navbar = () => {
         {/* Logo */}
         <a href="#home" className="flex items-center group">
           <img 
-            src="/images/logo.png" 
+            src="./images/logo.png" 
             alt="Vara Travels Logo" 
             className="h-24 md:h-36 lg:h-48 w-auto object-contain -my-6 md:-my-10 lg:-my-16 -ml-2 group-hover:scale-105 transition-transform drop-shadow-xl"
           />

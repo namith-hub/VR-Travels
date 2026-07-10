@@ -15,7 +15,7 @@ const Destinations = ({ onSelectDestination }) => {
   const destinations = [
     {
       name: "Goa",
-      image: "/images/goa.png",
+      image: "./images/goa.png",
       price: "₹12,999",
       duration: "4D/3N",
       rating: "4.8",
@@ -38,7 +38,7 @@ const Destinations = ({ onSelectDestination }) => {
     },
     {
       name: "Manali",
-      image: "/images/manali.png",
+      image: "./images/manali.png",
       price: "₹15,499",
       duration: "5D/4N",
       rating: "4.9",
@@ -62,7 +62,7 @@ const Destinations = ({ onSelectDestination }) => {
     },
     {
       name: "Kashmir",
-      image: "/images/kashmir.png",
+      image: "./images/kashmir.png",
       price: "₹22,999",
       duration: "6D/5N",
       rating: "5.0",
@@ -86,7 +86,7 @@ const Destinations = ({ onSelectDestination }) => {
     },
     {
       name: "Dubai",
-      image: "/images/dubai.png",
+      image: "./images/dubai.png",
       price: "₹45,999",
       duration: "5D/4N",
       rating: "4.9",
@@ -110,7 +110,7 @@ const Destinations = ({ onSelectDestination }) => {
     },
     {
       name: "Bali",
-      image: "/images/bali.png",
+      image: "./images/bali.png",
       price: "₹55,000",
       duration: "7D/6N",
       rating: "4.8",
@@ -134,7 +134,7 @@ const Destinations = ({ onSelectDestination }) => {
     },
     {
       name: "Maldives",
-      image: "/images/maldives.png",
+      image: "./images/maldives.png",
       price: "₹85,000",
       duration: "5D/4N",
       rating: "5.0",
@@ -158,7 +158,7 @@ const Destinations = ({ onSelectDestination }) => {
     },
     {
       name: "Ooty",
-      image: "/images/ooty.png",
+      image: "./images/ooty.png",
       price: "₹10,999",
       duration: "3D/2N",
       rating: "4.7",
@@ -181,7 +181,7 @@ const Destinations = ({ onSelectDestination }) => {
     },
     {
       name: "Mysore",
-      image: "/images/mysore.png",
+      image: "./images/mysore.png",
       price: "₹8,999",
       duration: "2D/1N",
       rating: "4.6",

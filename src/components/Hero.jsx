@@ -6,7 +6,7 @@ const Hero = () => {
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
         <img
-          src="/images/hero_bg.png"
+          src="./images/hero_bg.png"
           alt="Luxury Travel"
           className="w-full h-full object-cover"
         />

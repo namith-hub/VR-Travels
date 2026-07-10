@@ -2,10 +2,10 @@ import { motion } from 'framer-motion';
 
 const Gallery = () => {
   const images = [
-    { src: "/images/maldives.png", alt: "Maldives Water", class: "md:col-span-2 md:row-span-2" },
-    { src: "/images/kashmir.png", alt: "Kashmir Mountains", class: "md:col-span-2 md:row-span-1" },
-    { src: "/images/goa.png", alt: "Goa Beach", class: "md:col-span-1 md:row-span-1" },
-    { src: "/images/dubai.png", alt: "Dubai City", class: "md:col-span-1 md:row-span-1" },
+    { src: "./images/maldives.png", alt: "Maldives Water", class: "md:col-span-2 md:row-span-2" },
+    { src: "./images/kashmir.png", alt: "Kashmir Mountains", class: "md:col-span-2 md:row-span-1" },
+    { src: "./images/goa.png", alt: "Goa Beach", class: "md:col-span-1 md:row-span-1" },
+    { src: "./images/dubai.png", alt: "Dubai City", class: "md:col-span-1 md:row-span-1" },
   ];
 
   return (
